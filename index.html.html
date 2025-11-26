@@ -1,0 +1,216 @@
+<!DOCTYPE html>
+<html lang="pt-BR">
+<head>
+<meta charset="UTF-8">
+<meta name="viewport" content="width=device-width, initial-scale=1.0">
+<title>Arena do Guri</title>
+
+<style>
+/* ======== GERAL ======== */
+body {
+    margin: 0;
+    font-family: Arial, Helvetica, sans-serif;
+    background: #f0f0f0;
+}
+
+/* ======== HEADER ======== */
+header {
+    background: #0a8f36;
+    color: white;
+    text-align: center;
+    padding: 25px 10px;
+    font-size: 26px;
+    font-weight: bold;
+    letter-spacing: 2px;
+}
+
+/* ======== SEÇÃO – PISCINA ======== */
+#piscina {
+    background: url('fundoPiscina.jpg'); /* <<< sua imagem de fundo */
+    background-size: cover;
+    background-position: center;
+    background-repeat: no-repeat;
+
+    padding: 30px 20px;
+    color: #fff;
+    text-align: center;
+}
+
+.piscina-card {
+    background: #ffffff;
+    max-width: 500px;
+    margin: auto;
+    padding: 25px;
+    border-radius: 20px;
+    border: 5px solid #0b347a;
+    color: #000;
+    box-shadow: 0 4px 15px rgba(0,0,0,0.3);
+}
+
+.star {
+    font-size: 22px;
+    color: #0b347a;
+}
+
+/* ======== SEÇÃO – NORMAS E CONDUTAS ======== */
+#normas {
+    background: url('grama.jpg'); /* grama */
+    background-size: cover;
+    padding: 40px 20px;
+    color: #000;
+}
+
+.normas-box {
+    background: #ffffffee;
+    border-radius: 12px;
+    max-width: 600px;
+    margin: auto;
+    padding: 25px;
+}
+
+.normas-box h2 {
+    text-align: center;
+    font-size: 26px;
+    color: #b30000;
+}
+
+.norma {
+    background: #fff;
+    padding: 12px;
+    border-radius: 10px;
+    margin-bottom: 10px;
+    border-left: 6px solid #b30000;
+    font-size: 17px;
+}
+
+/* ======== SEÇÃO – VALORES SOCIETY ======== */
+#valores {
+    background: url('grama.jpg');
+    background-size: cover;
+    padding: 40px 20px;
+}
+
+.valores-box {
+    background: #ffffffdd;
+    max-width: 600px;
+    margin: auto;
+    padding: 25px;
+    border-radius: 15px;
+}
+
+.valores-box h2 {
+    text-align: center;
+    font-size: 30px;
+    color: #0b6623;
+}
+
+.price {
+    background: #e5ffe7;
+    padding: 12px;
+    font-size: 18px;
+    border-left: 8px solid #0b6623;
+    border-radius: 8px;
+    margin-bottom: 10px;
+}
+
+/* ======== FOOTER ======== */
+footer {
+    background: #0b6623;
+    color: #fff;
+    text-align: center;
+    padding: 15px;
+    margin-top: 20px;
+}
+</style>
+</head>
+
+<body>
+
+<header>
+    ARENA DO GURI SOCIETY CLUB
+</header>
+
+<!-- ===================== PISCINA ===================== -->
+<section id="piscina">
+
+    <img src="piscina.jpeg" alt="Piscina" style="width:50%; max-width:250px; border-radius:15px; margin-bottom:15px;">
+
+    <h1 style="font-size:34px; margin-bottom:10px;">PISCINA</h1>
+    <h2 style="letter-spacing:1px;">ARENA DO GURI</h2>
+
+    <br>
+
+    <div class="piscina-card">
+        <p><span class="star">★</span> <strong>Crianças de 05 à 10 anos:</strong><br>R$ 10,00</p>
+        <br>
+        <p><span class="star">★</span> <strong>Crianças a partir dos 10 anos e adultos:</strong><br>R$ 15,00</p>
+        <br>
+        <p style="font-size:14px; color:#333;">
+            Reforçamos que crianças menores de idade <br>
+            desacompanhadas dos pais e/ou responsáveis <br>
+            não terão acesso autorizado!
+        </p>
+    </div>
+</section>
+
+<!-- ===================== NORMAS ===================== -->
+<section id="normas">
+    <div class="normas-box">
+
+        <img src="normas.jpeg" alt="Normas da Arena" style="width:30%; max-width:120px; border-radius:12px; margin-bottom:15px;">
+
+        <h2>Normas e Condutas</h2>
+
+        <div class="norma"><strong>1.</strong> Respeito em 1º lugar! Sem preconceito, insultos ou xingamentos.</div>
+        <div class="norma"><strong>2.</strong> Prezamos pela limpeza. Jogue o lixo no local correto.</div>
+        <div class="norma"><strong>3.</strong> Não nos responsabilizamos por objetos esquecidos.</div>
+        <div class="norma"><strong>4.</strong> Proibida a entrada de alimentos e bebidas.</div>
+        <div class="norma"><strong>5.</strong> Animais não são permitidos.</div>
+        <div class="norma"><strong>6.</strong> A diversão é obrigatória! Aproveite!</div>
+    </div>
+</section>
+
+<!-- ===================== VALORES SOCIETY ===================== -->
+<section id="valores">
+    <div class="valores-box">
+
+        <img src="valores.jpeg" alt="Valores Society" style="width:30%; max-width:120px; border-radius:12px; margin-bottom:15px;">
+
+        <h2>VALORES</h2>
+
+        <h3>Jogos Individuais</h3>
+        <div class="price">• 60 minutos – <strong>R$ 150,00</strong></div>
+        <div class="price">• 90 minutos – <strong>R$ 200,00</strong></div>
+
+        <h3>Associações (Mensal)</h3>
+        <div class="price">• 60 minutos – <strong>R$ 580,00</strong></div>
+        <div class="price">• 90 minutos – <strong>R$ 780,00</strong></div>
+
+        <p><strong>Pagamentos:</strong> Dinheiro, Pix e Cartão (com taxa da maquininha).</p>
+    </div>
+</section>
+
+
+<footer style="text-align: center; padding: 20px; background-color: #2ecc71; color: white;">
+    <h3>Clique e entre em contato:</h3>
+
+    <!-- Link do WhatsApp -->
+    <a href="https://wa.me/71991008541" target="_blank" style="margin: 0 15px; text-decoration: none;">
+        <img src="https://cdn-icons-png.flaticon.com/512/733/733585.png" 
+             alt="WhatsApp" 
+             width="40" 
+             height="40">
+    </a>
+
+    <!-- Link do Instagram -->
+    <a href="https://www.instagram.com/arenadoguri?igsh=MWIxdjB0bDBrODR0eg==" target="_blank" style="margin: 0 15px; text-decoration: none;">
+        <img src="https://cdn-icons-png.flaticon.com/512/2111/2111463.png" 
+             alt="Instagram" 
+             width="40" 
+             height="40">
+    </a>
+
+    <p style="margin-top: 15px; font-weight: bold;">Arena do Guri - Todos os direitos reservados.</p>
+</footer>
+</body>
+</html>
